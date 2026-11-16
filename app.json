@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "skin-app",
-    "slug": "skin-app",
+    "name": "SkinClin AI",
+    "slug": "skinclin-ai",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -11,15 +11,53 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
+        "foregroundImage": "./assets/android-icon-foreground.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.skinclin.ai",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "resizeMode": "contain",
+          "backgroundColor": "#0B1B3A"
+        }
+      ],
+      "expo-status-bar",
+      "expo-font",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SkinClin AI uses the camera to photograph skin areas for analysis.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "SkinClin AI needs photo access to analyze skin images you choose."
+        }
+      ],
+      "expo-sqlite",
+      "expo-asset",
+      "react-native-blob-util"
+    ],
+    "scheme": "skinclin",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "backgroundColor": "#0B1B3A"
   }
 }

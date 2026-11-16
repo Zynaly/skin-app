@@ -39,3 +39,10 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# secrets
+.env
+!.env.example
+
+# local credential notes
+*.local.md

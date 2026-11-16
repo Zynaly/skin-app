@@ -1,0 +1,45 @@
+{
+  "name": "skinclin",
+  "runtime": "executorch",
+  "architecture": "custom_eformerv2_s2",
+  "inputSize": 224,
+  "numClasses": 23,
+  "camSize": 7,
+  "labels": [
+    "Acne and Rosacea",
+    "Actinic Keratosis / BCC / Malignant Lesions",
+    "Atopic Dermatitis",
+    "Bullous Disease",
+    "Cellulitis / Impetigo / Bacterial Infections",
+    "Eczema",
+    "Exanthems and Drug Eruptions",
+    "Hair Loss / Alopecia",
+    "Herpes / HPV / STDs",
+    "Light Diseases / Pigmentation Disorders",
+    "Lupus / Connective Tissue Diseases",
+    "Melanoma / Nevi / Moles",
+    "Nail Fungus / Nail Disease",
+    "Poison Ivy / Contact Dermatitis",
+    "Psoriasis / Lichen Planus",
+    "Scabies / Lyme / Infestations",
+    "Seborrheic Keratoses / Benign Tumors",
+    "Systemic Disease",
+    "Tinea / Ringworm / Candidiasis / Fungal",
+    "Urticaria / Hives",
+    "Vascular Tumors",
+    "Vasculitis",
+    "Warts / Molluscum / Viral Infections"
+  ],
+  "inputs": {
+    "pixels": "float32 [1,3,S,S] RGB 0..255"
+  },
+  "outputs": {
+    "feat": "float32 [1,C,h,w] final feature map; classifier + Grad-CAM in skinclin.head.json / head.ts"
+  },
+  "channels": 288,
+  "quantize": "static",
+  "sizeBytes": 13421184,
+  "sha256": "06746a4bef8233ca11f515f9e31a83cf70263ff4676325a30ac9663b3b7d3412",
+  "trained": false,
+  "checkpoint": null
+}
